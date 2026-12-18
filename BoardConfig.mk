@@ -106,3 +106,6 @@ TW_EXTRA_LANGUAGES := true
 TW_SCREEN_BLANK_ON_BOOT := true
 TW_INPUT_BLACKLIST := "hbtp_vm"
 TW_USE_TOOLBOX := true
+
+# --- OrangeFox R17.0 / Android 16 Overlay ---
+-include device/samsung/a12s/BoardConfig.orangefox.mk
