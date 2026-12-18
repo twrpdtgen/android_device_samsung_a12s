@@ -1,14 +1,10 @@
 #
-# Copyright (C) 2025 The Android Open Source Project
-# Copyright (C) 2025 SebaUbuntu's TWRP device tree generator
-#
-# SPDX-License-Identifier: Apache-2.0
+# Copyright (C) 2026 The OrangeFox Recovery Project
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_a12s.mk
+    $(LOCAL_DIR)/fox_a12s.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_a12s-user \
-    omni_a12s-userdebug \
-    omni_a12s-eng
+    fox_a12s-eng \
+    fox_a12s-userdebug
